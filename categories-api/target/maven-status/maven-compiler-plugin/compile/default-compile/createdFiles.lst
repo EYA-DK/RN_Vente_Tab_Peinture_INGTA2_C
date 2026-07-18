@@ -1,0 +1,13 @@
+com\belhadj\categoriesapi\model\Subcategory.class
+com\belhadj\categoriesapi\repository\SubcategoryRepository.class
+com\belhadj\categoriesapi\service\ProductService.class
+com\belhadj\categoriesapi\CategoriesApiApplication.class
+com\belhadj\categoriesapi\model\Category.class
+com\belhadj\categoriesapi\repository\ProductRepository.class
+com\belhadj\categoriesapi\repository\CategoryRepository.class
+com\belhadj\categoriesapi\controller\CategoryController.class
+com\belhadj\categoriesapi\controller\ProductController.class
+com\belhadj\categoriesapi\model\Product.class
+com\belhadj\categoriesapi\controller\SubcategoryController.class
+com\belhadj\categoriesapi\service\SubcategoryService.class
+com\belhadj\categoriesapi\service\CategoryService.class

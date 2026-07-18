@@ -1,0 +1,48 @@
+INSERT INTO categories (nom, description, icone, couleur) VALUES
+('Peinture a l''huile', 'Tableaux peints a l''huile sur toile', 'palette', '#1565C0'),
+('Aquarelle', 'Oeuvres realises en aquarelle sur papier', 'droplet', '#2E7D32'),
+('Art Contemporain', 'Creation artistique moderne et experimentale', 'star', '#6A1B9A'),
+('Paysage', 'Representations de paysages naturels et urbains', 'mountain', '#E65100'),
+('Portrait', 'Portraits et representations humaines', 'user', '#00838F');
+
+INSERT INTO subcategories (nom, description, icone, couleur, category_id) VALUES
+('Abstrait', 'Peintures abstraites non representatives', 'shapes', '#1976D2', 1),
+('Figuratif', 'Representations d''objets et de scenes', 'image', '#42A5F5', 1),
+('Marine', 'Peintures de scenes maritimes', 'anchor', '#0277BD', 1),
+('Fleurs', 'Natures mortes florales', 'flower', '#66BB6A', 2),
+('Paysages', 'Paysages en aquarelle', 'trees', '#388E3C', 2),
+('Portrait', 'Portraits en aquarelle', 'user', '#1B5E20', 2),
+('Installation', 'Installations artistiques immersives', 'cube', '#7B1FA2', 3),
+('Performance', 'Arts performatifs et vivants', 'zap', '#AB47BC', 3),
+('Video Art', 'Art numerique et video', 'film', '#9C27B0', 3),
+('Montagne', 'Representations de montagnes', 'mountain', '#E65100', 4),
+('Mer', 'Couchers de soleil et scenes marines', 'sunset', '#BF360C', 4),
+('Urbain', 'Paysages urbains et architecturaux', 'building', '#D84315', 4),
+('Visage', 'Etudes de visages humains', 'smile', '#00838F', 5),
+('Corps', 'Representations du corps humain', 'body', '#006064', 5),
+('Groupe', 'Portraits de groupes et familles', 'users', '#004D40', 5);
+
+INSERT INTO products (nom, description, prix, image_url, subcategory_id) VALUES
+('Nuit Etoilee', 'Tableau abstrait aux couleurs profondes', 1200.00, 'https://www.pauloeuvreart.org/couch/uploads/image/reproductions_artiste/vincent_van_gogh_la_nuit_toil_e.jpg', 1),
+('Mouvement Chaos', 'Composition dynamique en spirale', 950.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv-95sB-59wKvN6XXf_6sJaSyLpDuqooy-FsGwwZZ2AQ&s=10', 1),
+('Reflet Interior', 'Abstraction bleue et dorée', 1400.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu2zIJ4dXPO8vzNf2ar1JUwd0y6zDDya3lOgTxcxYwyA&s=10', 1),
+('Portrait de Jean', 'Portrait réaliste à l''huile', 800.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC7FsdIm-TQwjmEhjaLxMt9gXkyjjqRmcaqDMRIq4L8g&s=10', 2),
+('La Nature Morte', 'Nature morte aux fruits', 650.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWKaK0QyxuGlTLWIAseTCKnmcz0BVBBe6KSdd9Qieoag&s=10', 2),
+('Bateau dans la Brume', 'Scene marine atmospherique', 1100.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ48hOjXyvoAlwPwK8Etrezhoz6F6Ex6q6si714jyWtCdg8bOGZI9bkmbU&s=10', 3),
+('Tempete en Mer', 'Vagues se heurtant aux rochers', 1350.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN8epxvQ06zBj8t4wM-3RAsjBFhtagFiACwjiZzE510Q&s=10', 3),
+('Tournesols', 'Bouquet de tournesols lumineux', 450.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXkdq-0sbrrMTvE7NnuSgPg7QH8_QhiKX-AeK-lo8t8A&s=10', 4),
+('Roses du Matin', 'Delicates roses roses', 380.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZODndsfOp6D8mfX2MmqMXhGJX0h0Pz5oORzMuzdoqwQ&s=10', 4),
+('Foret Enchantee', 'Paysage forestier brumeux', 520.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStKyJYJNTvCfCp9h-5ue4qeJ9PfHP4isQXlTa9opbDfxxLd-02_xkwbm8l&s=10', 5),
+('Champs de Lavande', 'Champs violets sous le soleil', 480.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9L6ih7CWGO7M5onQkiN0ts3MNvc3-wK9_bhioraCDRg&s=10', 5),
+('Profil Femme', 'Portrait feminin delicat', 600.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyt7JIZDawCPridzAPUnhXAJI5lZYZkeLNe1xSib1JLw&s=10', 6),
+('Cube de Lumiere', 'Installation lumineuse interactive', 2500.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTES7natMEJ_vMSVlgI4NusNH88-6Tel-SK2OIwRKLsvg&s', 7),
+('Espace Virtual', 'Environnement numerique immersif', 1800.00, 'https://fisheyeimmersive.com/wp-content/uploads/sites/2/2024/01/screenshot2021-05-23at11-04-46am.png', 7),
+('Danse Contemporaine', 'Performance artistique en mouvement', 900.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mnBUPOOwPa4Pu8IR7UrIWX7S3DInqJPsOTBXUIjdeg&s=10', 8),
+('Expression Corporelle', 'Art performance et corps', 750.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl2b0RNkvZMR_Lt0LCAlXqTqtMOI5NrOS5yqFJ2QcJYGRHkpJzVAbIChI&s=10', 8),
+('Sequence Digital', 'Video art en boucle', 1200.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0LWvAjvtPQRKbaQjso-V4D0wnGrXpKSxDT8CKGIuJCQ&s=10', 9),
+('Montagne Blanc', 'Sommet enneige majestueux', 880.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTckhKMIZ4-7iozwLdJ_z9dGZqqWu1RgwUSyIwyRvM8ZA&s=10', 10),
+('Coucher de Soleil', 'Soleil couchant sur la mer', 720.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUuLpJ7tNVTRRGtlcjAk50UqB5Wa7pS8gs29mUzGM77E2nN7a_zmkKGQ1D&s=10', 11),
+('Rues de Paris', 'Vie urbaine nocturne', 950.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbTsdIEDj-216d-j2wGEnvWxY_8DUDIZl6engh8QC8iA&s=10', 12),
+('Le Regard', 'Portrait en gros plan', 1100.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXRkOmZ-68fsrUTECOl_1a6JwEUEWcb9OgXnvK64yLnw&s=10', 13),
+('Anatomie', 'Etude du corps humain', 1300.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSESsJjqpoCdawHpBIRs7UWB0Bq6-CCRtxeD-7NLXO_2g&s=10', 14),
+('Reunion', 'Groupe d''amis en nature', 680.00, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0u-mxgJ6FXxMFABCgKOYt9fNyD82xdxVBab-0JdbFcw&s=10', 15);
